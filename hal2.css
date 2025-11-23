@@ -1,0 +1,90 @@
+*, html{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+ body{
+  background-color: #a7e7f5; 
+ }
+
+ nav{
+   background-color: rgb(112, 182, 207);
+   display: flex;
+   justify-content: space-between;
+   padding: 2rem;
+
+}
+nav div{
+   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+nav ul {
+   gap: 1rem;
+   display: flex;
+   align-items: center;
+   list-style: none;
+}
+nav ul li a {
+   text-decoration: none;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.wrapper {
+    display: flex;       
+    align-items: center;        
+    background-color: #ffffff;  
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+  
+}
+
+.image-box img {
+    width: 150px;
+    height: none;
+    border-radius: none;
+    margin-right: 30px;
+}
+
+.text-card h1 {
+    padding: 10px;
+    width: 10px;
+    font-size: 10px;
+    justify-content: center;
+}
+
+.card{
+    display: flex;             
+    background-color: #ffffff;  
+    padding: 20px;
+    margin: 10px auto;
+    border-radius: 20px;
+    justify-content: center;
+
+
+}
+div img{
+   margin: 30px;
+   padding: 5px;
+width: 250px;
+height: 150px;
+cursor: pointer;
+transition: 400ms;
+border-radius: 13px;
+}
+div img:hover{
+   transform: scale(1.03);
+   filter: grayscale(1);
+}
+div .contact{
+   justify-content: center;
+   text-decoration: none;
+}
+.text-card2{
+       display: flex;             
+    background-color: #ffffff;  
+    padding: 10px;
+    margin: 20px;
+    border-radius: 20px;
+    justify-content: center;
+   font-size: medium;
+}
